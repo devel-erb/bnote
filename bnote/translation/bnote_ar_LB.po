@@ -29,8 +29,9 @@ msgstr "%A %d %B %Y %H:%M:%S"
 msgid "&New"
 msgstr ""
 
-#: ../apps/timer/timer_app.py ../apps/braille_learning/operation_app.py
+#: ../apps/braille_learning/operation_app.py
 #: ../apps/braille_learning/write_word_app.py ../apps/skeleton/skeleton_app.py
+#: ../apps/timer/timer_app.py
 msgid "&about"
 msgstr ""
 
@@ -69,12 +70,12 @@ msgstr "ال&زاوية"
 msgid "&annotation"
 msgstr "الت&جزئة"
 
-#: ../apps/settings/settings_app.py ../apps/braille_learning/operation_app.py
-#: ../apps/braille_learning/write_word_app.py
-#: ../apps/wikipedia/wikipedia_app.py ../apps/edt/editor_app.py
-#: ../apps/daisy/daisy_app.py ../apps/fman/file_manager_app.py
-#: ../apps/ai_assistant/ai_assistant_app.py ../apps/agenda/agenda_app.py
-#: ../apps/music/music_app.py
+#: ../apps/agenda/agenda_app.py ../apps/ai_assistant/ai_assistant_app.py
+#: ../apps/braille_learning/operation_app.py
+#: ../apps/braille_learning/write_word_app.py ../apps/daisy/daisy_app.py
+#: ../apps/edt/editor_app.py ../apps/fman/file_manager_app.py
+#: ../apps/music/music_app.py ../apps/settings/settings_app.py
+#: ../apps/wikipedia/wikipedia_app.py
 msgid "&applications"
 msgstr "الت&طبيقات"
 
@@ -117,7 +118,7 @@ msgstr ""
 msgid "&bloc evaluation"
 msgstr "مجموع ال&مقطع"
 
-#: ../apps/settings/settings_app.py ../apps/fman/file_manager_app.py
+#: ../apps/fman/file_manager_app.py ../apps/settings/settings_app.py
 msgid "&bluetooth"
 msgstr "&بلوتوث"
 
@@ -139,26 +140,26 @@ msgstr "&علامات مرجعية"
 msgid "&braille language"
 msgstr "ال&لغة"
 
-#: ../apps/settings/settings_app.py ../apps/edt/editor_app.py
+#: ../apps/edt/editor_app.py ../apps/settings/settings_app.py
 msgid "&braille type"
 msgstr "نوع ال&برايل"
 
-#: ../apps/settings/settings_app.py ../apps/music/music_app.py
+#: ../apps/music/music_app.py ../apps/settings/settings_app.py
 msgid "&bxml"
 msgstr ""
 
-#: ../apps/translator/translator_app.py ../apps/games/mines_app.py
-#: ../apps/games/master_mind_app.py ../apps/timer/timer_app.py
-#: ../apps/media/mp3_app.py ../apps/media/radio_app.py
-#: ../apps/settings/settings_app.py ../apps/braille_learning/operation_app.py
-#: ../apps/braille_learning/write_word_app.py
-#: ../apps/eole/eole_search_dialog_box.py ../apps/wikipedia/wikipedia_app.py
+#: ../apps/agenda/agenda_app.py ../apps/ai_assistant/ai_assistant_app.py
+#: ../apps/braille_learning/operation_app.py
+#: ../apps/braille_learning/write_word_app.py ../apps/daisy/daisy_app.py
 #: ../apps/edt/editor_app.py ../apps/edt/editor_base_app.py
-#: ../apps/daisy/daisy_app.py ../apps/fman/file_manager_app.py
-#: ../apps/ai_assistant/ai_assistant_app.py ../apps/agenda/agenda_app.py
-#: ../apps/music/music_app.py ../apps/skeleton/skeleton_app.py
-#: ../ui/ui_parameters_list.py ../ui/ui_settings_dialog_box.py
-#: ../tools/volume_speed_dialog_box.py
+#: ../apps/eole/eole_search_dialog_box.py ../apps/fman/file_manager_app.py
+#: ../apps/games/master_mind_app.py ../apps/games/mines_app.py
+#: ../apps/media/mp3_app.py ../apps/media/radio_app.py
+#: ../apps/music/music_app.py ../apps/settings/settings_app.py
+#: ../apps/skeleton/skeleton_app.py ../apps/timer/timer_app.py
+#: ../apps/translator/translator_app.py ../apps/wikipedia/wikipedia_app.py
+#: ../tools/volume_speed_dialog_box.py ../ui/ui_parameters_list.py
+#: ../ui/ui_settings_dialog_box.py
 msgid "&cancel"
 msgstr "إل&غاء الأمر"
 
@@ -187,12 +188,12 @@ msgstr ""
 msgid "&chose languages"
 msgstr "ال&لغة"
 
-#: ../apps/translator/translator_app.py ../apps/timer/timer_app.py
+#: ../apps/timer/timer_app.py ../apps/translator/translator_app.py
 #, fuzzy
 msgid "&clear"
 msgstr "&حذف الكل"
 
-#: ../apps/settings/settings_app.py ../apps/music/music_app.py
+#: ../apps/music/music_app.py ../apps/settings/settings_app.py
 msgid "&clef"
 msgstr ""
 
@@ -200,12 +201,12 @@ msgstr ""
 msgid "&clock"
 msgstr "ال&ساعة"
 
-#: ../apps/timer/timer_app.py ../apps/kdd/kdd_search_dialog_box.py
-#: ../apps/settings/settings_app.py ../apps/eole/eole_search_dialog_box.py
-#: ../apps/wikipedia/wikipedia_app.py ../apps/edt/editor_app.py
-#: ../apps/daisy/daisy_app.py ../apps/fman/file_manager_app.py
-#: ../apps/ai_assistant/ai_assistant_app.py ../apps/agenda/agenda_app.py
-#: ../apps/music/music_app.py
+#: ../apps/agenda/agenda_app.py ../apps/ai_assistant/ai_assistant_app.py
+#: ../apps/daisy/daisy_app.py ../apps/edt/editor_app.py
+#: ../apps/eole/eole_search_dialog_box.py ../apps/fman/file_manager_app.py
+#: ../apps/kdd/kdd_search_dialog_box.py ../apps/music/music_app.py
+#: ../apps/settings/settings_app.py ../apps/timer/timer_app.py
+#: ../apps/wikipedia/wikipedia_app.py
 msgid "&close"
 msgstr "إ&غلاق"
 
@@ -225,7 +226,7 @@ msgstr "الضغط ال&متتابع"
 msgid "&copy"
 msgstr "&نسخ"
 
-#: ../apps/settings/settings_app.py ../apps/music/music_app.py
+#: ../apps/music/music_app.py ../apps/settings/settings_app.py
 #, fuzzy
 msgid "&credit words"
 msgstr "ال&محرر"
@@ -234,7 +235,7 @@ msgstr "ال&محرر"
 msgid "&cursor visible"
 msgstr "&مؤشر ظاهر"
 
-#: ../apps/settings/settings_app.py ../apps/edt/editor_app.py
+#: ../apps/edt/editor_app.py ../apps/settings/settings_app.py
 msgid "&date"
 msgstr "ال&تاريخ"
 
@@ -242,9 +243,9 @@ msgstr "ال&تاريخ"
 msgid "&day"
 msgstr ""
 
-#: ../apps/games/mines_app.py ../apps/games/master_mind_app.py
-#: ../apps/timer/timer_app.py ../apps/media/mp3_app.py
-#: ../apps/settings/settings_app.py ../apps/agenda/agenda_app.py
+#: ../apps/agenda/agenda_app.py ../apps/games/master_mind_app.py
+#: ../apps/games/mines_app.py ../apps/media/mp3_app.py
+#: ../apps/settings/settings_app.py ../apps/timer/timer_app.py
 #, fuzzy
 msgid "&delete"
 msgstr "حذف"
@@ -266,7 +267,7 @@ msgstr ""
 msgid "&developer mode"
 msgstr ""
 
-#: ../apps/translator/translator_app.py ../apps/edt/editor_app.py
+#: ../apps/edt/editor_app.py ../apps/translator/translator_app.py
 #, fuzzy
 msgid "&device"
 msgstr "نوع الجهاز"
@@ -298,14 +299,14 @@ msgstr "الضغط مرتين بل&يونة"
 msgid "&down"
 msgstr "إ&طفاء الجهاز"
 
-#: ../apps/kdd/kdd_search_dialog_box.py ../apps/eole/eole_search_dialog_box.py
+#: ../apps/eole/eole_search_dialog_box.py ../apps/kdd/kdd_search_dialog_box.py
 #, fuzzy
 msgid "&download"
 msgstr "إ&طفاء الجهاز"
 
-#: ../apps/wikipedia/wikipedia_app.py ../apps/edt/editor_base_app.py
-#: ../apps/daisy/daisy_app.py ../apps/fman/file_manager_app.py
-#: ../apps/ai_assistant/ai_assistant_app.py
+#: ../apps/ai_assistant/ai_assistant_app.py ../apps/daisy/daisy_app.py
+#: ../apps/edt/editor_base_app.py ../apps/fman/file_manager_app.py
+#: ../apps/wikipedia/wikipedia_app.py
 msgid "&edit"
 msgstr "&تحرير"
 
@@ -373,8 +374,8 @@ msgstr ""
 msgid "&explorer"
 msgstr "ا&ستكشاف"
 
-#: ../apps/settings/settings_app.py ../apps/edt/editor_app.py
-#: ../apps/agenda/agenda_app.py
+#: ../apps/agenda/agenda_app.py ../apps/edt/editor_app.py
+#: ../apps/settings/settings_app.py
 #, fuzzy
 msgid "&export"
 msgstr "ا&ستكشاف"
@@ -398,14 +399,14 @@ msgstr "ا&ستكشاف"
 msgid "&favorites"
 msgstr ""
 
-#: ../apps/wikipedia/wikipedia_app.py ../apps/edt/editor_app.py
-#: ../apps/daisy/daisy_app.py ../apps/fman/file_manager_app.py
-#: ../apps/ai_assistant/ai_assistant_app.py ../apps/music/music_app.py
+#: ../apps/ai_assistant/ai_assistant_app.py ../apps/daisy/daisy_app.py
+#: ../apps/edt/editor_app.py ../apps/fman/file_manager_app.py
+#: ../apps/music/music_app.py ../apps/wikipedia/wikipedia_app.py
 msgid "&file"
 msgstr "&ملف"
 
-#: ../apps/settings/settings_app.py ../apps/fman/file_manager_app.py
-#: ../apps/agenda/agenda_app.py ../apps/skeleton/skeleton_app.py
+#: ../apps/agenda/agenda_app.py ../apps/fman/file_manager_app.py
+#: ../apps/settings/settings_app.py ../apps/skeleton/skeleton_app.py
 #, fuzzy
 msgid "&file name"
 msgstr "إ&عادة تسمية"
@@ -415,7 +416,7 @@ msgstr "إ&عادة تسمية"
 msgid "&find"
 msgstr "بحث"
 
-#: ../apps/settings/settings_app.py ../apps/music/music_app.py
+#: ../apps/music/music_app.py ../apps/settings/settings_app.py
 msgid "&fingering"
 msgstr ""
 
@@ -449,8 +450,8 @@ msgstr ""
 msgid "&game details"
 msgstr ""
 
-#: ../apps/edt/editor_base_app.py ../apps/fman/file_manager_app.py
-#: ../apps/agenda/agenda_app.py
+#: ../apps/agenda/agenda_app.py ../apps/edt/editor_base_app.py
+#: ../apps/fman/file_manager_app.py
 msgid "&goto"
 msgstr "ال&ذهاب إلى"
 
@@ -467,7 +468,7 @@ msgstr "ساعات"
 msgid "&ignore upper case"
 msgstr "ت&جاهل الأحرف الكبيرة"
 
-#: ../apps/settings/settings_app.py ../apps/agenda/agenda_app.py
+#: ../apps/agenda/agenda_app.py ../apps/settings/settings_app.py
 #, fuzzy
 msgid "&import"
 msgstr "ا&ستكشاف"
@@ -514,7 +515,7 @@ msgstr ""
 msgid "&item"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/music/music_app.py
+#: ../apps/music/music_app.py ../apps/settings/settings_app.py
 msgid "&karaoke"
 msgstr ""
 
@@ -577,7 +578,7 @@ msgstr ""
 msgid "&lyricist"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/music/music_app.py
+#: ../apps/music/music_app.py ../apps/settings/settings_app.py
 msgid "&lyrics"
 msgstr ""
 
@@ -676,22 +677,22 @@ msgstr ""
 msgid "&musical content"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/music/music_app.py
+#: ../apps/music/music_app.py ../apps/settings/settings_app.py
 msgid "&musicxml"
 msgstr ""
 
-#: ../apps/games/mines_app.py ../apps/games/master_mind_app.py
-#: ../apps/settings/settings_app.py ../apps/fman/file_manager_app.py
+#: ../apps/fman/file_manager_app.py ../apps/games/master_mind_app.py
+#: ../apps/games/mines_app.py ../apps/settings/settings_app.py
 msgid "&name"
 msgstr "ال&اسم"
 
-#: ../apps/games/mines_app.py ../apps/games/master_mind_app.py
-#: ../apps/agenda/agenda_app.py
+#: ../apps/agenda/agenda_app.py ../apps/games/master_mind_app.py
+#: ../apps/games/mines_app.py
 msgid "&new"
 msgstr ""
 
-#: ../apps/media/mp3_app.py ../apps/edt/editor_base_app.py
-#: ../apps/agenda/agenda_app.py
+#: ../apps/agenda/agenda_app.py ../apps/edt/editor_base_app.py
+#: ../apps/media/mp3_app.py
 msgid "&next"
 msgstr "ال&تالي"
 
@@ -705,12 +706,11 @@ msgstr "ال&فقرة"
 msgid "&next week"
 msgstr "ال&تالي"
 
-#: ../apps/timer/timer_app.py ../apps/media/mp3_app.py
-#: ../apps/media/radio_app.py ../apps/settings/settings_app.py
-#: ../apps/braille_learning/operation_app.py
+#: ../apps/agenda/agenda_app.py ../apps/braille_learning/operation_app.py
 #: ../apps/braille_learning/write_word_app.py ../apps/edt/editor_base_app.py
-#: ../apps/fman/file_manager_app.py ../apps/agenda/agenda_app.py
-#: ../apps/music/music_app.py
+#: ../apps/fman/file_manager_app.py ../apps/media/mp3_app.py
+#: ../apps/media/radio_app.py ../apps/music/music_app.py
+#: ../apps/settings/settings_app.py ../apps/timer/timer_app.py
 msgid "&no"
 msgstr "&لا"
 
@@ -737,22 +737,22 @@ msgstr ""
 msgid "&octave sign"
 msgstr ""
 
-#: ../apps/translator/translator_app.py ../apps/games/mines_app.py
-#: ../apps/games/master_mind_app.py ../apps/timer/timer_app.py
-#: ../apps/media/mp3_app.py ../apps/media/radio_app.py
-#: ../apps/settings/settings_app.py ../apps/braille_learning/operation_app.py
-#: ../apps/braille_learning/write_word_app.py
-#: ../apps/wikipedia/wikipedia_app.py ../apps/edt/editor_app.py
-#: ../apps/edt/editor_base_app.py ../apps/daisy/daisy_app.py
-#: ../apps/fman/file_manager_app.py ../apps/ai_assistant/ai_assistant_app.py
-#: ../apps/agenda/agenda_app.py ../apps/music/music_app.py
-#: ../apps/skeleton/skeleton_app.py ../ui/ui_parameters_list.py
-#: ../ui/ui_message_dialog_box.py ../ui/ui_settings_dialog_box.py
-#: ../tools/volume_speed_dialog_box.py
+#: ../apps/agenda/agenda_app.py ../apps/ai_assistant/ai_assistant_app.py
+#: ../apps/braille_learning/operation_app.py
+#: ../apps/braille_learning/write_word_app.py ../apps/daisy/daisy_app.py
+#: ../apps/edt/editor_app.py ../apps/edt/editor_base_app.py
+#: ../apps/fman/file_manager_app.py ../apps/games/master_mind_app.py
+#: ../apps/games/mines_app.py ../apps/media/mp3_app.py
+#: ../apps/media/radio_app.py ../apps/music/music_app.py
+#: ../apps/settings/settings_app.py ../apps/skeleton/skeleton_app.py
+#: ../apps/timer/timer_app.py ../apps/translator/translator_app.py
+#: ../apps/wikipedia/wikipedia_app.py ../tools/volume_speed_dialog_box.py
+#: ../ui/ui_message_dialog_box.py ../ui/ui_parameters_list.py
+#: ../ui/ui_settings_dialog_box.py
 msgid "&ok"
 msgstr "&موافق"
 
-#: ../apps/media/mp3_app.py ../apps/fman/file_manager_app.py
+#: ../apps/fman/file_manager_app.py ../apps/media/mp3_app.py
 msgid "&open"
 msgstr ""
 
@@ -803,8 +803,8 @@ msgstr ""
 msgid "&pedal"
 msgstr ""
 
-#: ../apps/media/mp3_app.py ../apps/media/radio_app.py
-#: ../apps/daisy/daisy_app.py ../apps/music/music_app.py
+#: ../apps/daisy/daisy_app.py ../apps/media/mp3_app.py
+#: ../apps/media/radio_app.py ../apps/music/music_app.py
 msgid "&play"
 msgstr ""
 
@@ -874,7 +874,7 @@ msgstr "إ&عادة"
 msgid "&remove"
 msgstr "إ&زالة"
 
-#: ../apps/timer/timer_app.py ../apps/fman/file_manager_app.py
+#: ../apps/fman/file_manager_app.py ../apps/timer/timer_app.py
 msgid "&rename"
 msgstr "إ&عادة تسمية"
 
@@ -927,8 +927,8 @@ msgstr "إ&عادة التشغيل"
 msgid "&rythm type"
 msgstr ""
 
-#: ../apps/media/mp3_app.py ../apps/edt/editor_app.py
-#: ../apps/ai_assistant/ai_assistant_app.py ../apps/music/music_app.py
+#: ../apps/ai_assistant/ai_assistant_app.py ../apps/edt/editor_app.py
+#: ../apps/media/mp3_app.py ../apps/music/music_app.py
 msgid "&save"
 msgstr "&حفظ"
 
@@ -944,17 +944,17 @@ msgstr ""
 msgid "&scan"
 msgstr ""
 
-#: ../apps/games/mines_app.py ../apps/games/master_mind_app.py
 #: ../apps/braille_learning/operation_app.py
-#: ../apps/braille_learning/write_word_app.py
+#: ../apps/braille_learning/write_word_app.py ../apps/games/master_mind_app.py
+#: ../apps/games/mines_app.py
 msgid "&score"
 msgstr ""
 
-#: ../apps/games/mines_app.py ../apps/games/master_mind_app.py
+#: ../apps/games/master_mind_app.py ../apps/games/mines_app.py
 msgid "&scores"
 msgstr ""
 
-#: ../apps/kdd/kdd_search_dialog_box.py ../apps/eole/eole_search_dialog_box.py
+#: ../apps/eole/eole_search_dialog_box.py ../apps/kdd/kdd_search_dialog_box.py
 msgid "&search"
 msgstr ""
 
@@ -988,7 +988,7 @@ msgstr "تحديد ال&كل"
 msgid "&selection"
 msgstr "نهاية ال&تحديد"
 
-#: ../apps/translator/translator_app.py ../apps/fman/file_manager_app.py
+#: ../apps/fman/file_manager_app.py ../apps/translator/translator_app.py
 msgid "&send to"
 msgstr "إ&رسال إلى"
 
@@ -1042,8 +1042,8 @@ msgstr ""
 msgid "&spaces"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/edt/editor_base_app.py
-#: ../apps/music/music_app.py
+#: ../apps/edt/editor_base_app.py ../apps/music/music_app.py
+#: ../apps/settings/settings_app.py
 msgid "&speed"
 msgstr "ال&سرعة"
 
@@ -1051,7 +1051,7 @@ msgstr "ال&سرعة"
 msgid "&standby"
 msgstr "ال&تعليق"
 
-#: ../apps/timer/timer_app.py ../apps/media/radio_app.py
+#: ../apps/media/radio_app.py ../apps/timer/timer_app.py
 msgid "&start"
 msgstr ""
 
@@ -1065,7 +1065,7 @@ msgstr "&تحديد"
 msgid "&start selection"
 msgstr "&تحديد"
 
-#: ../apps/media/radio_app.py ../apps/daisy/daisy_app.py
+#: ../apps/daisy/daisy_app.py ../apps/media/radio_app.py
 #: ../apps/music/music_app.py
 msgid "&stop"
 msgstr ""
@@ -1166,12 +1166,12 @@ msgstr "&فك الضغط"
 msgid "&usb"
 msgstr "&قرص USB"
 
-#: ../apps/media/mp3_app.py ../apps/media/radio_app.py
-#: ../apps/settings/settings_app.py ../apps/edt/editor_base_app.py
+#: ../apps/edt/editor_base_app.py ../apps/media/mp3_app.py
+#: ../apps/media/radio_app.py ../apps/settings/settings_app.py
 msgid "&value"
 msgstr "ال&قيمة"
 
-#: ../apps/games/mines_app.py ../apps/games/master_mind_app.py
+#: ../apps/games/master_mind_app.py ../apps/games/mines_app.py
 #: ../apps/settings/settings_app.py
 msgid "&view"
 msgstr ""
@@ -1185,7 +1185,7 @@ msgstr "ال&ظهور"
 msgid "&vocal"
 msgstr "صوتي"
 
-#: ../apps/settings/settings_app.py ../apps/edt/editor_base_app.py
+#: ../apps/edt/editor_base_app.py ../apps/settings/settings_app.py
 #, fuzzy
 msgid "&vocalize"
 msgstr "&صوتي"
@@ -1194,9 +1194,9 @@ msgstr "&صوتي"
 msgid "&voice"
 msgstr ""
 
-#: ../apps/media/radio_app.py ../apps/settings/settings_app.py
-#: ../apps/edt/editor_base_app.py ../apps/daisy/daisy_app.py
-#: ../apps/music/music_app.py
+#: ../apps/daisy/daisy_app.py ../apps/edt/editor_base_app.py
+#: ../apps/media/radio_app.py ../apps/music/music_app.py
+#: ../apps/settings/settings_app.py
 msgid "&volume"
 msgstr "&حجم الصوت"
 
@@ -1232,12 +1232,11 @@ msgstr "ال&محرر"
 msgid "&year"
 msgstr "السنة"
 
-#: ../apps/timer/timer_app.py ../apps/media/mp3_app.py
-#: ../apps/media/radio_app.py ../apps/settings/settings_app.py
-#: ../apps/braille_learning/operation_app.py
+#: ../apps/agenda/agenda_app.py ../apps/braille_learning/operation_app.py
 #: ../apps/braille_learning/write_word_app.py ../apps/edt/editor_base_app.py
-#: ../apps/fman/file_manager_app.py ../apps/agenda/agenda_app.py
-#: ../apps/music/music_app.py
+#: ../apps/fman/file_manager_app.py ../apps/media/mp3_app.py
+#: ../apps/media/radio_app.py ../apps/music/music_app.py
+#: ../apps/settings/settings_app.py ../apps/timer/timer_app.py
 msgid "&yes"
 msgstr "&نعم"
 
@@ -1397,7 +1396,7 @@ msgstr ""
 msgid "Adult"
 msgstr ""
 
-#: ../apps/kdd/kdd_search_dialog_box.py ../apps/eole/eole_search_dialog_box.py
+#: ../apps/eole/eole_search_dialog_box.py ../apps/kdd/kdd_search_dialog_box.py
 #, fuzzy
 msgid "All"
 msgstr "البرايل"
@@ -1603,7 +1602,7 @@ msgstr "الجزء"
 msgid "age"
 msgstr "الزاوية"
 
-#: ../apps/settings/settings_app.py ../apps/agenda/agenda_app.py
+#: ../apps/agenda/agenda_app.py ../apps/settings/settings_app.py
 msgid "agenda"
 msgstr ""
 
@@ -1708,7 +1707,7 @@ msgstr ""
 msgid "are you sure to delete all saved play list?"
 msgstr ""
 
-#: ../apps/games/mines_app.py ../apps/games/master_mind_app.py
+#: ../apps/games/master_mind_app.py ../apps/games/mines_app.py
 msgid "are you sure to delete high score for {}"
 msgstr ""
 
@@ -1737,8 +1736,8 @@ msgstr "الإحصاءات"
 msgid "ask"
 msgstr ""
 
-#: ../apps/edt/math_opy/l1lllll1l_opy_.py
 #: ../apps/edt/math_opy/l111l1lll_opy_.py
+#: ../apps/edt/math_opy/l1lllll1l_opy_.py
 msgid "assignment must be only into parameter"
 msgstr "يجب أن يكون التعيين في المعيار"
 
@@ -1746,7 +1745,7 @@ msgstr "يجب أن يكون التعيين في المعيار"
 msgid "at startup, report events not done"
 msgstr ""
 
-#: ../apps/internal.py ../apps/daisy/daisy_app.py ../apps/music/music_app.py
+#: ../apps/daisy/daisy_app.py ../apps/internal.py ../apps/music/music_app.py
 msgid "au&dio"
 msgstr "&صوتي"
 
@@ -1758,8 +1757,8 @@ msgstr "صوتي"
 msgid "august"
 msgstr ""
 
-#: ../apps/kdd/kdd_search_dialog_box.py ../apps/eole/eole_search_dialog_box.py
-#: ../apps/daisy/daisy_app.py
+#: ../apps/daisy/daisy_app.py ../apps/eole/eole_search_dialog_box.py
+#: ../apps/kdd/kdd_search_dialog_box.py
 msgid "author"
 msgstr ""
 
@@ -1844,7 +1843,7 @@ msgstr ""
 msgid "bloc error"
 msgstr "حزمة الخطأ"
 
-#: ../apps/settings/settings_app.py ../apps/fman/file_manager_app.py
+#: ../apps/fman/file_manager_app.py ../apps/settings/settings_app.py
 #: ../ui/ui_file_manager_tools.py
 msgid "bluetooth"
 msgstr "البلوتوث"
@@ -1912,7 +1911,7 @@ msgstr ""
 msgid "boum !"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/eole/eole_search_dialog_box.py
+#: ../apps/eole/eole_search_dialog_box.py ../apps/settings/settings_app.py
 msgid "braille"
 msgstr "البرايل"
 
@@ -2053,7 +2052,7 @@ msgstr "&تعطل"
 msgid "c&reate"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/agenda/agenda_app.py
+#: ../apps/agenda/agenda_app.py ../apps/settings/settings_app.py
 #, fuzzy
 msgid "calendar"
 msgstr "قياسيd"
@@ -2072,7 +2071,7 @@ msgstr "إل&غاء الأمر"
 msgid "character"
 msgstr "حرف"
 
-#: ../apps/edt/editor_base_app.py ../apps/daisy/daisy_app.py
+#: ../apps/daisy/daisy_app.py ../apps/edt/editor_base_app.py
 msgid "characters"
 msgstr "الأحرف"
 
@@ -2106,7 +2105,7 @@ msgstr "اللغات"
 msgid "chose your level"
 msgstr ""
 
-#: ../apps/wikipedia/wikipedia_app.py ../apps/edt/editor_app.py
+#: ../apps/edt/editor_app.py ../apps/wikipedia/wikipedia_app.py
 msgid "clean&up"
 msgstr "&مسح"
 
@@ -2236,12 +2235,12 @@ msgstr "&قص"
 msgid "current folder"
 msgstr "مجلد جديد"
 
-#: ../apps/wikipedia/wikipedia_app.py ../apps/edt/editor_base_app.py
-#: ../apps/daisy/daisy_app.py ../apps/ai_assistant/ai_assistant_app.py
+#: ../apps/ai_assistant/ai_assistant_app.py ../apps/daisy/daisy_app.py
+#: ../apps/edt/editor_base_app.py ../apps/wikipedia/wikipedia_app.py
 msgid "curs&or"
 msgstr "ال&مؤشر"
 
-#: ../apps/games/master_mind_app.py ../apps/edt/editor_base_app.py
+#: ../apps/edt/editor_base_app.py ../apps/games/master_mind_app.py
 msgid "cursor"
 msgstr "المؤشر"
 
@@ -2300,7 +2299,7 @@ msgstr "درجة"
 msgid "dele&te"
 msgstr "&حذف"
 
-#: ../apps/media/mp3_app.py ../apps/fman/file_manager_app.py
+#: ../apps/fman/file_manager_app.py ../apps/media/mp3_app.py
 msgid "delete"
 msgstr "حذف"
 
@@ -2355,11 +2354,11 @@ msgstr ""
 msgid "discharging"
 msgstr "dischargingتفريغ"
 
-#: ../apps/edt/math_opy/l111lll1l_opy_.py ../apps/edt/math_opy/l1llllll_opy_.py
-#: ../apps/edt/math_opy/l11l1l11_opy_.py ../apps/edt/math_opy/l1lllll1l_opy_.py
-#: ../apps/edt/math_opy/l11l111l_opy_.py ../apps/edt/math_opy/l1ll1lll_opy_.py
 #: ../apps/edt/math_opy/l111l1lll_opy_.py
-#: ../apps/edt/math_opy/l1l1l1ll1_opy_.py
+#: ../apps/edt/math_opy/l111lll1l_opy_.py ../apps/edt/math_opy/l11l111l_opy_.py
+#: ../apps/edt/math_opy/l11l1l11_opy_.py ../apps/edt/math_opy/l1l1l1ll1_opy_.py
+#: ../apps/edt/math_opy/l1ll1lll_opy_.py ../apps/edt/math_opy/l1lllll1l_opy_.py
+#: ../apps/edt/math_opy/l1llllll_opy_.py
 msgid "division by zero"
 msgstr "القسمة على صفر"
 
@@ -2510,9 +2509,9 @@ msgstr "ا&ستكشاف"
 msgid "edit"
 msgstr "تحرير"
 
-#: ../apps/media/mp3_app.py ../apps/kdd/kdd_search_dialog_box.py
-#: ../apps/settings/settings_app.py ../apps/eole/eole_search_dialog_box.py
 #: ../apps/edt/editor_app.py ../apps/edt/editor_base_app.py
+#: ../apps/eole/eole_search_dialog_box.py ../apps/kdd/kdd_search_dialog_box.py
+#: ../apps/media/mp3_app.py ../apps/settings/settings_app.py
 msgid "editor"
 msgstr "المحرر"
 
@@ -2636,7 +2635,7 @@ msgstr "خطأ أثناء الحذف."
 msgid "error during restoration from trash."
 msgstr "خطأ أثناء الإستعادة من سلة المهملات."
 
-#: ../apps/edt/math_opy/l11ll_opy_.py ../apps/edt/math_opy/l11_opy_.py
+#: ../apps/edt/math_opy/l11_opy_.py ../apps/edt/math_opy/l11ll_opy_.py
 msgid "error during set_parameters"
 msgstr "خطأ في أثناء إعداد _المعايير"
 
@@ -2693,7 +2692,7 @@ msgstr "الإعدادات"
 msgid "expert"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/fman/file_manager_app.py
+#: ../apps/fman/file_manager_app.py ../apps/settings/settings_app.py
 msgid "explorer"
 msgstr "إستكشاف"
 
@@ -2746,7 +2745,7 @@ msgstr "الت&جزئة"
 msgid "fa (+)/re (-)"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/fman/file_manager_app.py
+#: ../apps/fman/file_manager_app.py ../apps/settings/settings_app.py
 msgid "failed to import the file, check the source and try again."
 msgstr ""
 
@@ -2762,8 +2761,8 @@ msgstr ""
 msgid "february"
 msgstr ""
 
-#: ../apps/edt/editor_base_app.py ../apps/fman/file_manager_app.py
-#: ../apps/agenda/agenda_app.py
+#: ../apps/agenda/agenda_app.py ../apps/edt/editor_base_app.py
+#: ../apps/fman/file_manager_app.py
 msgid "fi&nd"
 msgstr "ب&حث"
 
@@ -2810,8 +2809,8 @@ msgstr "الملف {} موجود. هل تريد استبداله؟"
 msgid "file {} exists. do you want to replace it?"
 msgstr "الملف {} موجود. هل تريد استبداله؟"
 
-#: ../apps/edt/edt/read_file.py ../apps/music/music_opy/music_write_file.py
-#: ../apps/music/music_opy/music_read_file.py
+#: ../apps/edt/edt/read_file.py ../apps/music/music_opy/music_read_file.py
+#: ../apps/music/music_opy/music_write_file.py
 msgid "file {} type not supported."
 msgstr "ملف{} نوع غير متوافر."
 
@@ -2825,7 +2824,7 @@ msgstr "إ&عادة تسمية"
 msgid "files &number"
 msgstr "إ&عادة تسمية"
 
-#: ../apps/edt/editor_base_app.py ../apps/agenda/agenda_app.py
+#: ../apps/agenda/agenda_app.py ../apps/edt/editor_base_app.py
 msgid "find"
 msgstr "بحث"
 
@@ -2912,7 +2911,7 @@ msgstr ""
 msgid "for today ({})"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/eole/eole_search_dialog_box.py
+#: ../apps/eole/eole_search_dialog_box.py ../apps/settings/settings_app.py
 msgid "format"
 msgstr "تنسيق"
 
@@ -2928,8 +2927,8 @@ msgstr ""
 msgid "forward display"
 msgstr "عرض ما يلي"
 
-#: ../apps/wikipedia/wikipedia_app.py ../apps/edt/editor_base_app.py
-#: ../apps/daisy/daisy_app.py ../apps/ai_assistant/ai_assistant_app.py
+#: ../apps/ai_assistant/ai_assistant_app.py ../apps/daisy/daisy_app.py
+#: ../apps/edt/editor_base_app.py ../apps/wikipedia/wikipedia_app.py
 msgid "forward in grade2 braille"
 msgstr ""
 
@@ -2965,11 +2964,11 @@ msgstr ""
 msgid "function"
 msgstr "وظيفة"
 
-#: ../apps/edt/math_opy/l1111111l_opy_.py ../apps/edt/math_opy/l1llllll_opy_.py
-#: ../apps/edt/math_opy/l1lllll1l_opy_.py
+#: ../apps/edt/math_opy/l1111111l_opy_.py
 #: ../apps/edt/math_opy/l1111ll11_opy_.py
 #: ../apps/edt/math_opy/l111l1lll_opy_.py
 #: ../apps/edt/math_opy/l1l1l1ll1_opy_.py
+#: ../apps/edt/math_opy/l1lllll1l_opy_.py ../apps/edt/math_opy/l1llllll_opy_.py
 msgid "function not evaluable"
 msgstr "وظيفة غير متوافرة"
 
@@ -2994,13 +2993,13 @@ msgstr ""
 msgid "good, you have found the good word!!!"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/edt/editor_app.py
+#: ../apps/edt/editor_app.py ../apps/settings/settings_app.py
 #: ../apps/skeleton/skeleton_app.py
 #, fuzzy
 msgid "grade 1"
 msgstr "مستوى برايل1"
 
-#: ../apps/settings/settings_app.py ../apps/edt/editor_app.py
+#: ../apps/edt/editor_app.py ../apps/settings/settings_app.py
 #: ../apps/skeleton/skeleton_app.py
 #, fuzzy
 msgid "grade 2"
@@ -3108,18 +3107,18 @@ msgstr "إدراج"
 msgid "inactive"
 msgstr "غير ناشط"
 
-#: ../apps/edt/editor_app.py ../apps/edt/math_opy/l1llllll_opy_.py
-#: ../apps/edt/math_opy/l1l1l1ll1_opy_.py
+#: ../apps/edt/editor_app.py ../apps/edt/math_opy/l1l1l1ll1_opy_.py
+#: ../apps/edt/math_opy/l1llllll_opy_.py
 msgid "infinite value"
 msgstr ""
 
-#: ../apps/games/mines_app.py ../apps/games/master_mind_app.py
-#: ../apps/timer/timer_app.py ../apps/media/mp3_app.py
-#: ../apps/media/radio_app.py ../apps/settings/settings_app.py
-#: ../apps/braille_learning/operation_app.py
+#: ../apps/agenda/agenda_app.py ../apps/braille_learning/operation_app.py
 #: ../apps/braille_learning/write_word_app.py ../apps/fman/file_manager_app.py
-#: ../apps/agenda/agenda_app.py ../apps/music/music_app.py
-#: ../apps/skeleton/skeleton_app.py ../ui/ui_message_dialog_box.py
+#: ../apps/games/master_mind_app.py ../apps/games/mines_app.py
+#: ../apps/media/mp3_app.py ../apps/media/radio_app.py
+#: ../apps/music/music_app.py ../apps/settings/settings_app.py
+#: ../apps/skeleton/skeleton_app.py ../apps/timer/timer_app.py
+#: ../ui/ui_message_dialog_box.py
 msgid "information"
 msgstr "معلومات"
 
@@ -3146,7 +3145,7 @@ msgstr "ملف جديد"
 msgid "install dependencies done"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/fman/file_manager_app.py
+#: ../apps/fman/file_manager_app.py ../apps/settings/settings_app.py
 msgid "install done, restart new version..."
 msgstr ""
 
@@ -3158,17 +3157,17 @@ msgstr ""
 msgid "installation in progres..."
 msgstr ""
 
-#: ../apps/edt/math_opy/l111lll1l_opy_.py ../apps/edt/math_opy/l11l1l11_opy_.py
-#: ../apps/edt/math_opy/l11l111l_opy_.py ../apps/edt/math_opy/l1ll1lll_opy_.py
+#: ../apps/edt/math_opy/l111lll1l_opy_.py ../apps/edt/math_opy/l11l111l_opy_.py
+#: ../apps/edt/math_opy/l11l1l11_opy_.py ../apps/edt/math_opy/l1ll1lll_opy_.py
 msgid "invalid argument"
 msgstr "محاورة غير صالحة"
 
-#: ../apps/edt/math_opy/l1llllll_opy_.py ../apps/edt/math_opy/l1l1l1ll1_opy_.py
+#: ../apps/edt/math_opy/l1l1l1ll1_opy_.py ../apps/edt/math_opy/l1llllll_opy_.py
 msgid "invalid argument, list needed"
 msgstr "محاورة غير صالح, تحتاج القائمة"
 
+#: ../apps/edt/math_opy/l1l1l1ll1_opy_.py ../apps/edt/math_opy/l1llllll_opy_.py
 #: ../apps/edt/math_opy/math_nemeth_parser.py
-#: ../apps/edt/math_opy/l1llllll_opy_.py ../apps/edt/math_opy/l1l1l1ll1_opy_.py
 msgid "invalid arguments"
 msgstr "محاورة غير صالح"
 
@@ -3176,9 +3175,9 @@ msgstr "محاورة غير صالح"
 msgid "invalid column number."
 msgstr "رقم عمود غير صالح."
 
-#: ../apps/edt/math_opy/l1llllll_opy_.py ../apps/edt/math_opy/l11l1l11_opy_.py
-#: ../apps/edt/math_opy/math_parser.py ../apps/edt/math_opy/l1ll1lll_opy_.py
-#: ../apps/edt/math_opy/l1l1l1ll1_opy_.py
+#: ../apps/edt/math_opy/l11l1l11_opy_.py ../apps/edt/math_opy/l1l1l1ll1_opy_.py
+#: ../apps/edt/math_opy/l1ll1lll_opy_.py ../apps/edt/math_opy/l1llllll_opy_.py
+#: ../apps/edt/math_opy/math_parser.py
 msgid "invalid function"
 msgstr "وظيفة غير صالحة"
 
@@ -3214,7 +3213,7 @@ msgstr "إ&عادة تسمية"
 msgid "item"
 msgstr ""
 
-#: ../apps/edt/math_opy/l1lll1_opy_.py ../apps/edt/math_opy/l111l_opy_.py
+#: ../apps/edt/math_opy/l111l_opy_.py ../apps/edt/math_opy/l1lll1_opy_.py
 msgid "item not evaluable"
 msgstr "عنصر غير متوافر"
 
@@ -3272,7 +3271,7 @@ msgstr ""
 msgid "language"
 msgstr "اللغة"
 
-#: ../apps/translator/translator_app.py ../apps/edt/editor_app.py
+#: ../apps/edt/editor_app.py ../apps/translator/translator_app.py
 #, fuzzy
 msgid "language &encoding"
 msgstr "اللغة"
@@ -3509,7 +3508,7 @@ msgstr "يتم النقل {}% {}"
 msgid "mp3"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/music/music_app.py
+#: ../apps/music/music_app.py ../apps/settings/settings_app.py
 msgid "music"
 msgstr ""
 
@@ -3598,7 +3597,7 @@ msgstr "نهاية ال&تحديد"
 msgid "musicxml words"
 msgstr ""
 
-#: ../apps/fman/file_manager_app.py ../apps/agenda/agenda_app.py
+#: ../apps/agenda/agenda_app.py ../apps/fman/file_manager_app.py
 msgid "my &documents"
 msgstr "&مستنداتي"
 
@@ -3643,7 +3642,7 @@ msgstr ""
 msgid "ne&xt"
 msgstr "ال&تالي"
 
-#: ../apps/edt/math_opy/l1llllll_opy_.py ../apps/edt/math_opy/l1l1l1ll1_opy_.py
+#: ../apps/edt/math_opy/l1l1l1ll1_opy_.py ../apps/edt/math_opy/l1llllll_opy_.py
 msgid "negative sqrt error"
 msgstr "خطأ جذر تربيعي سلبي"
 
@@ -3668,7 +3667,7 @@ msgstr "مجلد جديد"
 msgid "new part"
 msgstr ""
 
-#: ../apps/games/mines_app.py ../apps/games/master_mind_app.py
+#: ../apps/games/master_mind_app.py ../apps/games/mines_app.py
 #, fuzzy
 msgid "new score"
 msgstr "كتاب جديد"
@@ -3677,9 +3676,10 @@ msgstr "كتاب جديد"
 msgid "next &day"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/braille_learning/operation_app.py
+#: ../apps/braille_learning/operation_app.py
 #: ../apps/braille_learning/write_word_app.py ../apps/music/music_app.py
-#: ../apps/skeleton/skeleton_app.py ../ui/ui_checkbox.py
+#: ../apps/settings/settings_app.py ../apps/skeleton/skeleton_app.py
+#: ../ui/ui_checkbox.py
 msgid "no"
 msgstr "&لا"
 
@@ -3724,7 +3724,7 @@ msgstr "لا &للكل"
 msgid "no internet."
 msgstr ""
 
-#: ../apps/kdd/kdd_search_dialog_box.py ../apps/eole/eole_search_dialog_box.py
+#: ../apps/eole/eole_search_dialog_box.py ../apps/kdd/kdd_search_dialog_box.py
 msgid "no internet..."
 msgstr ""
 
@@ -3738,7 +3738,7 @@ msgstr "&اسم bnote"
 msgid "no result"
 msgstr "ال&نتيجة"
 
-#: ../apps/kdd/kdd_search_dialog_box.py ../apps/eole/eole_search_dialog_box.py
+#: ../apps/eole/eole_search_dialog_box.py ../apps/kdd/kdd_search_dialog_box.py
 #, fuzzy
 msgid "no results..."
 msgstr "ال&نتيجة"
@@ -3760,11 +3760,11 @@ msgstr "عادي"
 msgid "not connected"
 msgstr "bnote &مرئية"
 
-#: ../apps/translator/translator_app.py ../apps/edt/editor_app.py
+#: ../apps/edt/editor_app.py ../apps/translator/translator_app.py
 msgid "not device connected"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/agenda/agenda_app.py
+#: ../apps/agenda/agenda_app.py ../apps/settings/settings_app.py
 msgid "not done"
 msgstr ""
 
@@ -3812,7 +3812,7 @@ msgstr ""
 msgid "ok"
 msgstr "&موافق"
 
-#: ../apps/media/mp3_app.py ../apps/fman/file_manager_app.py
+#: ../apps/fman/file_manager_app.py ../apps/media/mp3_app.py
 msgid "open"
 msgstr ""
 
@@ -3856,7 +3856,7 @@ msgstr "إ&عادة التشغيل"
 msgid "paired devices"
 msgstr "الأ&جهزة المقترنة"
 
-#: ../apps/edt/editor_base_app.py ../apps/daisy/daisy_app.py
+#: ../apps/daisy/daisy_app.py ../apps/edt/editor_base_app.py
 msgid "paragraphs"
 msgstr "الفقرات"
 
@@ -3880,7 +3880,7 @@ msgstr "الأحرف"
 msgid "part &name"
 msgstr "ال&اسم"
 
-#: ../apps/settings/settings_app.py ../apps/fman/file_manager_app.py
+#: ../apps/fman/file_manager_app.py ../apps/settings/settings_app.py
 #, fuzzy
 msgid "password"
 msgstr "الكلمات"
@@ -4024,7 +4024,7 @@ msgstr ""
 msgid "read only"
 msgstr ""
 
-#: ../apps/edt/editor_base_app.py ../apps/daisy/daisy_app.py
+#: ../apps/daisy/daisy_app.py ../apps/edt/editor_base_app.py
 msgid "reading..."
 msgstr "القراءة..."
 
@@ -4087,7 +4087,7 @@ msgstr "إستعادة"
 msgid "restoring {}% {}"
 msgstr "restoring {}% {}"
 
-#: ../apps/kdd/kdd_search_dialog_box.py ../apps/eole/eole_search_dialog_box.py
+#: ../apps/eole/eole_search_dialog_box.py ../apps/kdd/kdd_search_dialog_box.py
 #, fuzzy
 msgid "result"
 msgstr "ال&نتيجة"
@@ -4162,7 +4162,7 @@ msgstr ""
 msgid "score's work title"
 msgstr ""
 
-#: ../apps/games/mines_app.py ../apps/games/master_mind_app.py
+#: ../apps/games/master_mind_app.py ../apps/games/mines_app.py
 msgid "scores"
 msgstr ""
 
@@ -4180,7 +4180,7 @@ msgstr "بطاقة الذاكرة"
 msgid "sdcard: {}"
 msgstr "بطاقة الذاكرة"
 
-#: ../apps/kdd/kdd_search_dialog_box.py ../apps/eole/eole_search_dialog_box.py
+#: ../apps/eole/eole_search_dialog_box.py ../apps/kdd/kdd_search_dialog_box.py
 msgid "search for authors, titles and abstracts"
 msgstr ""
 
@@ -4295,7 +4295,7 @@ msgstr "تحديد ال&كل"
 msgid "send se&lection to"
 msgstr "نهاية ال&تحديد"
 
-#: ../apps/translator/translator_app.py ../apps/edt/editor_app.py
+#: ../apps/edt/editor_app.py ../apps/translator/translator_app.py
 #, fuzzy
 msgid "send text to"
 msgstr "إرسال إلى"
@@ -4325,7 +4325,7 @@ msgstr ""
 msgid "serial number: {}"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/fman/file_manager_app.py
+#: ../apps/fman/file_manager_app.py ../apps/settings/settings_app.py
 msgid "set the date and time before updating bnote."
 msgstr ""
 
@@ -4427,7 +4427,7 @@ msgstr ""
 msgid "spaces in label"
 msgstr ""
 
-#: ../apps/settings/settings_app.py ../apps/edt/editor_base_app.py
+#: ../apps/edt/editor_base_app.py ../apps/settings/settings_app.py
 msgid "speed"
 msgstr "السرعة"
 
@@ -4453,9 +4453,9 @@ msgstr "تسريع {}"
 msgid "ssid"
 msgstr ""
 
-#: ../apps/wikipedia/wikipedia_app.py ../apps/edt/editor_app.py
-#: ../apps/daisy/daisy_app.py ../apps/ai_assistant/ai_assistant_app.py
-#: ../apps/music/music_app.py
+#: ../apps/ai_assistant/ai_assistant_app.py ../apps/daisy/daisy_app.py
+#: ../apps/edt/editor_app.py ../apps/music/music_app.py
+#: ../apps/wikipedia/wikipedia_app.py
 msgid "sta&tistics"
 msgstr "إح&صاءات"
 
@@ -4480,7 +4480,7 @@ msgstr "بداية المستند, لم يتم العثور على النص."
 msgid "start/stop"
 msgstr "&تحديد"
 
-#: ../apps/edt/editor_base_app.py ../apps/daisy/daisy_app.py
+#: ../apps/daisy/daisy_app.py ../apps/edt/editor_base_app.py
 msgid "statistics"
 msgstr "الإحصاءات"
 
@@ -4667,7 +4667,7 @@ msgstr ""
 msgid "time"
 msgstr "الوقت"
 
-#: ../apps/timer/timer_app.py ../apps/settings/settings_app.py
+#: ../apps/settings/settings_app.py ../apps/timer/timer_app.py
 #, fuzzy
 msgid "timer"
 msgstr "الوقت"
@@ -4676,8 +4676,8 @@ msgstr "الوقت"
 msgid "timer application, version {}, copyright (C)2023 Theotime Berthod."
 msgstr ""
 
-#: ../apps/media/mp3_app.py ../apps/kdd/kdd_search_dialog_box.py
-#: ../apps/eole/eole_search_dialog_box.py ../apps/daisy/daisy_app.py
+#: ../apps/daisy/daisy_app.py ../apps/eole/eole_search_dialog_box.py
+#: ../apps/kdd/kdd_search_dialog_box.py ../apps/media/mp3_app.py
 msgid "title"
 msgstr ""
 
@@ -4698,7 +4698,7 @@ msgstr ""
 msgid "to do for {}"
 msgstr ""
 
-#: ../apps/kdd/kdd_search_dialog_box.py ../apps/eole/eole_search_dialog_box.py
+#: ../apps/eole/eole_search_dialog_box.py ../apps/kdd/kdd_search_dialog_box.py
 msgid "to many result (found {} and maxi is {})"
 msgstr ""
 
@@ -4720,7 +4720,7 @@ msgstr "ال&مستند"
 msgid "to the s&tart of doc"
 msgstr "ال&مستند"
 
-#: ../apps/settings/settings_app.py ../apps/agenda/agenda_app.py
+#: ../apps/agenda/agenda_app.py ../apps/settings/settings_app.py
 msgid "today"
 msgstr ""
 
@@ -4746,7 +4746,7 @@ msgstr "إعادة التشغيل..."
 msgid "translation copy to the clipboard"
 msgstr ""
 
-#: ../apps/translator/translator_app.py ../apps/settings/settings_app.py
+#: ../apps/settings/settings_app.py ../apps/translator/translator_app.py
 #, fuzzy
 msgid "translator"
 msgstr "نقل"
@@ -4817,7 +4817,7 @@ msgstr "هل تريد تثبيت التحديث?"
 msgid "unable to unplug safely the usb flash disk."
 msgstr "تعذر نزع قرص USB بأمان."
 
-#: ../apps/settings/settings_app.py ../apps/fman/file_manager_app.py
+#: ../apps/fman/file_manager_app.py ../apps/settings/settings_app.py
 #, fuzzy
 msgid "unable to update."
 msgstr "هل تريد تثبيت التحديث?"
@@ -4838,7 +4838,7 @@ msgstr ""
 msgid "undefined parameters"
 msgstr "معايير غير معرّفة"
 
-#: ../apps/kdd/kdd_search_dialog_box.py ../apps/eole/eole_search_dialog_box.py
+#: ../apps/eole/eole_search_dialog_box.py ../apps/kdd/kdd_search_dialog_box.py
 msgid "unexpected error ({})"
 msgstr ""
 
@@ -4888,7 +4888,7 @@ msgstr ""
 msgid "usb"
 msgstr "usb"
 
-#: ../apps/fman/file_manager_app.py ../apps/agenda/agenda_app.py
+#: ../apps/agenda/agenda_app.py ../apps/fman/file_manager_app.py
 #, fuzzy
 msgid "usb &key"
 msgstr "&قرص USB"
@@ -5001,8 +5001,8 @@ msgstr ""
 msgid "voice"
 msgstr ""
 
-#: ../apps/media/mp3_app.py ../apps/media/radio_app.py
-#: ../apps/settings/settings_app.py ../apps/edt/editor_base_app.py
+#: ../apps/edt/editor_base_app.py ../apps/media/mp3_app.py
+#: ../apps/media/radio_app.py ../apps/settings/settings_app.py
 msgid "volume"
 msgstr "حجم الصوت"
 
@@ -5034,13 +5034,13 @@ msgstr "خفض حجم الصوت {}"
 msgid "volume up, {}%"
 msgstr "زيادة حجم الصوت {}"
 
-#: ../apps/games/mines_app.py ../apps/games/master_mind_app.py
-#: ../apps/timer/timer_app.py ../apps/media/mp3_app.py
-#: ../apps/settings/settings_app.py ../apps/braille_learning/operation_app.py
+#: ../apps/agenda/agenda_app.py ../apps/ai_assistant/ai_assistant_app.py
+#: ../apps/braille_learning/operation_app.py
 #: ../apps/braille_learning/write_word_app.py ../apps/edt/editor_app.py
 #: ../apps/edt/editor_base_app.py ../apps/fman/file_manager_app.py
-#: ../apps/ai_assistant/ai_assistant_app.py ../apps/agenda/agenda_app.py
-#: ../apps/music/music_app.py
+#: ../apps/games/master_mind_app.py ../apps/games/mines_app.py
+#: ../apps/media/mp3_app.py ../apps/music/music_app.py
+#: ../apps/settings/settings_app.py ../apps/timer/timer_app.py
 msgid "warning"
 msgstr "تنبيه"
 
@@ -5052,8 +5052,8 @@ msgstr ""
 msgid "wednesday"
 msgstr ""
 
-#: ../apps/edt/math_opy/l1lllll1l_opy_.py
 #: ../apps/edt/math_opy/l111l1lll_opy_.py
+#: ../apps/edt/math_opy/l1lllll1l_opy_.py
 msgid "weighted arithmetic mean invalid"
 msgstr "الحساب المرجح يعني غير صالح"
 
@@ -5100,7 +5100,7 @@ msgstr ""
 msgid "word game"
 msgstr "الكلمات"
 
-#: ../apps/edt/editor_base_app.py ../apps/daisy/daisy_app.py
+#: ../apps/daisy/daisy_app.py ../apps/edt/editor_base_app.py
 msgid "words"
 msgstr "الكلمات"
 
@@ -5296,7 +5296,7 @@ msgstr ""
 msgid "{} not done"
 msgstr ""
 
-#: ../apps/kdd/kdd_search_dialog_box.py ../apps/eole/eole_search_dialog_box.py
+#: ../apps/eole/eole_search_dialog_box.py ../apps/kdd/kdd_search_dialog_box.py
 #, fuzzy
 msgid "{} results found..."
 msgstr "ورقة{} لم يتم العثور على النوع."
