@@ -130,6 +130,7 @@ class Settings(metaclass=SingletonMeta):
             },
             "update": {"auto_check": False},
             "eole": {"user_name": "", "token": ""},
+            "kdd": {"user_name": "", "password": ""},
             "translator": {"base_language": "French", "translate_language": "English"},
             "stm32": {
                 "name": "",
@@ -256,6 +257,7 @@ class Settings(metaclass=SingletonMeta):
             },
             "update": {"auto_check": (True, False)},
             "eole": {"user_name": "", "token": ""},
+            "kdd": {"user_name": "", "password": ""},
             "stm32": {
                 "name": "",
                 "len": range(0, 81),
